@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Dev: full stack",
+      "type": "npm",
+      "script": "dev",
+      "path": ".",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      },
+      "isBackground": true,
+      "runOptions": { "instanceLimit": 1 }
+    }
+  ]
+}
